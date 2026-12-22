@@ -2,7 +2,7 @@
 
 <img src="assets/thisisummam-profile.gif" width="260" alt="thisisummam profile gif" />
 
-<h1>Khairul Ummam A.K.A thisisummam</h1>
+<h1>Khairul Ummam a.k.a. thisisummam</h1>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=1000&color=6AA2FF&center=true&vCenter=true&width=900&lines=Halo%2C+aku+Ummam!;Informatics+Engineering+Student+%40+UIR;Web+Developer+%7C+Roblox+Game+Dev+%7C+3D+%26+Content+Creator;Building+web+tools%2C+worlds+%26+short+stories;Fokus+pada+proses%2C+syukuri+setiap+hasil." alt="Typing SVG" />
 
