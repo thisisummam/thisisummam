@@ -15,7 +15,7 @@
 - Mahasiswa **Teknik Informatika** di Universitas Islam Riau (UIR)
 - Fokus membangun aplikasi web & utilitas interaktif, *game* di **Roblox Studio**, dan animasi pendek bergaya 3D *blocky*
 - Suka alur kerja yang bersih, praktis, dan konsisten — fokus pada usaha yang stabil tanpa *overthinking*
-- Hobi fotografi, videografi, *badminton*, dan bereksperimen dengan *creative tech*
+- Hobi fotografi, videografi, dan video editing
 
 <br>
 
