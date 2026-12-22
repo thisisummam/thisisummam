@@ -83,7 +83,7 @@
 
 <div align="center">
 
-<a href="https://thisisummam.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A1147?style=for-the-badge&logo=vercel&logoColor=6AA2FF" alt="Portfolio" /></a>
+<a href="https://thisisummam.vercel.app/portofolio"><img src="https://img.shields.io/badge/Portfolio-0A1147?style=for-the-badge&logo=vercel&logoColor=6AA2FF" alt="Portfolio" /></a>
 <a href="mailto:thisisummam.dev@gmail.com"><img src="https://img.shields.io/badge/Email-2A6ADF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://www.youtube.com/@thisisummam"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 <a href="https://www.roblox.com/users/8646367450/profile"><img src="https://img.shields.io/badge/Roblox-000000?style=for-the-badge&logo=roblox&logoColor=00A2FF" alt="Roblox" /></a>
